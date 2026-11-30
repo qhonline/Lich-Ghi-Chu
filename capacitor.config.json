@@ -1,0 +1,8 @@
+{
+  "appId": "com.lichghichu.app",
+  "appName": "Lịch Ghi Chú",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}

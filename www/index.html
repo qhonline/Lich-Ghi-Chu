@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#2563eb" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Lịch Ghi Chú Âm Dương</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="nav-group">
+        <button id="prevBtn" class="icon-btn" aria-label="2 tuần trước">◀</button>
+        <span id="rangeTitle" class="month-title">Tháng 12, 2026</span>
+        <button id="nextBtn" class="icon-btn" aria-label="2 tuần sau">▶</button>
+      </div>
+      <div class="actions-group">
+        <button id="todayBtn" class="icon-btn btn-today">Hôm nay</button>
+        <button id="menuBtn" class="icon-btn" aria-label="Tìm kiếm & Sao lưu">🔍</button>
+      </div>
+    </header>
+
+    <main id="calendarRows" class="calendar-rows"></main>
+  </div>
+
+  <!-- Search & Backup Modal -->
+  <div id="modalBackdrop" class="modal-backdrop hidden">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <span>Tìm kiếm & Sao lưu</span>
+        <button id="closeModalBtn" class="close-btn">Đóng</button>
+      </div>
+      <input id="searchInput" class="note-input" type="search" placeholder="Tìm ghi chú (vd: 85mm, đám cưới, Hà...)" />
+      <div id="searchResults" class="search-results"></div>
+      <div class="backup-actions">
+        <button id="exportBtn" type="button">Xuất file sao lưu</button>
+        <label for="importFile">Khôi phục từ file</label>
+        <input id="importFile" type="file" accept="application/json" hidden />
+      </div>
+    </div>
+  </div>
+
+  <script src="lunar.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
